@@ -3,95 +3,66 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Joshua Wilkison's engineering projects: an augmented spark igniter test stand, pressure instrumentation, and Tyche static-fire telemetry.">
+  <meta name="description" content="Engineering portfolio of Joshua Wilkison, featuring the ASI Test Stand and Tyche Static Fire.">
   <meta name="theme-color" content="#0b0a0e">
-  <title>Joshua Wilkison — Engineering Projects</title>
+  <title>Joshua Wilkison — Engineering Portfolio</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%230b0a0e'/%3E%3Cpath d='M20 7v13c0 5-9 7-10 0' fill='none' stroke='%23bd91ff' stroke-width='4'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css?v=1d3f9db62a61">
+  <link rel="stylesheet" href="styles.css?v=gallery-1">
 </head>
 <body>
-  <a class="skip" href="#projects">Skip to projects</a>
-  <header class="page-header wrap">
-    <div>
-      <h1>Joshua Wilkison</h1>
-      <p>Mechanical engineering · Embry-Riddle Aeronautical University</p>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="site-name" href="./">Joshua Wilkison<span>Engineering Portfolio</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+      </nav>
     </div>
-    <nav aria-label="Main navigation">
-      <a href="#projects">Projects</a>
-      <a href="#about">About</a>
-    </nav>
   </header>
-
-  <main class="wrap">
-    <section id="projects" aria-labelledby="projects-title">
-      <h2 id="projects-title" class="section-title">Projects</h2>
-      <div class="project-board">
-        <article class="project-card" aria-labelledby="asi-title">
-          <div class="card-heading">
-            <span class="category">Test equipment</span>
-            <h3 id="asi-title">ASI Test Stand</h3>
-            <p class="subtitle">Augmented spark igniter testing</p>
-            <p class="project-meta">Sole engineer · Started March 2026</p>
-          </div>
-          <div class="card-body">
-            <p>Fluid system, data acquisition, and control software for testing torch igniters.</p>
-            <h4>My work</h4>
-            <ul class="work-list">
-              <li>Fluid delivery and component integration</li>
-              <li>Pressure instrumentation and calibration</li>
-              <li>LabJack data acquisition and control software</li>
-              <li>Valve and ignition hardware interfaces</li>
-            </ul>
-            <dl class="project-details">
-              <div><dt>Measurement</dt><dd>4–20 mA pressure transducers</dd></div>
-              <div><dt>Controls</dt><dd>Relay-controlled valves and ignition</dd></div>
-              <div><dt>Development scope</dt><dd>Ethanol, hydrogen, and methane torch igniters</dd></div>
-            </dl>
-          </div>
-        </article>
-
-        <article class="project-card" aria-labelledby="tyche-title">
-          <div class="card-heading">
-            <span class="category">Test recording</span>
-            <h3 id="tyche-title">Tyche Static Fire</h3>
-            <p class="subtitle">Video with pressure telemetry</p>
-          </div>
-          <figure class="test-recording">
-            <video controls playsinline preload="metadata" poster="assets/tyche-hotfire.jpg" aria-label="Tyche static fire with pressure telemetry">
-              <source src="assets/tyche-test.mp4" type="video/mp4">
-              <a href="assets/tyche-test.mp4">Download the test video</a>.
-            </video>
-            <figcaption>Static-fire footage with chamber, fuel-injector, and LOX-injector pressure traces.</figcaption>
-          </figure>
-          <div class="card-body recording-details">
-            <h4>Recorded channels</h4>
-            <ul class="channel-list">
-              <li>Chamber pressure</li>
-              <li>Fuel-injector pressure</li>
-              <li>LOX-injector pressure</li>
-            </ul>
-            <a class="file-link" href="assets/tyche-test.mp4" download>Download video</a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="about" id="about" aria-labelledby="about-title">
-      <div class="about-summary">
-        <h2 id="about-title" class="section-title">About</h2>
+  <main class="wrap" id="main">
+    <section class="intro" aria-labelledby="about-title" id="about">
+      <div>
+        <h1 id="about-title">About Me</h1>
         <p>I'm a mechanical engineering student at Embry-Riddle's Prescott campus and a member of the Rocket Development Lab. My work includes fluid systems, test instrumentation, controls, and manufacturing.</p>
       </div>
-      <div class="tools">
-        <h3>Tools & experience</h3>
-        <dl class="tool-list">
+      <p class="affiliation"><strong>Mechanical Engineering</strong><br>Embry-Riddle Aeronautical University<br>Prescott, Arizona</p>
+    </section>
+
+    <section class="projects" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <ul class="gallery">
+        <li>
+          <a class="tile" href="asi-test-stand.html">
+            <div class="tile-visual scope-visual" aria-hidden="true">
+              <div class="scope-map">
+                <span class="diagram-top">ASI TEST STAND</span>
+                <div class="diagram-stems"></div>
+                <div class="diagram-row"><span>Fluid<br>systems</span><span>Instrumentation</span><span>Test<br>controls</span></div>
+              </div>
+            </div>
+            <h3>ASI Test Stand</h3>
+            <p>Fluid systems, instrumentation, and controls</p>
+          </a>
+        </li>
+        <li>
+          <a class="tile" href="tyche-static-fire.html">
+            <img class="tile-visual" src="assets/tyche-hotfire.jpg" alt="" width="1920" height="1080">
+            <h3>Tyche Static Fire</h3>
+            <p>Test footage and pressure telemetry</p>
+          </a>
+        </li>
+      </ul>
+    </section>
+    <section class="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Tools &amp; experience</h2>
+      <dl class="tool-list">
           <div><dt>Instrumentation</dt><dd>LabJack · LabVIEW · pressure transducers · calibration</dd></div>
           <div><dt>Analysis</dt><dd>MATLAB · Rocket Propulsion Analysis</dd></div>
           <div><dt>Manufacturing</dt><dd>CNC and manual machining · composites · technical drawings</dd></div>
         </dl>
-      </div>
     </section>
   </main>
-
   <footer class="wrap page-footer">
     <span>Joshua Wilkison</span>
     <a href="https://github.com/jbwilkison/jbwilkison.github.io">Website source</a>

@@ -1,13 +1,7 @@
-# Joshua Wilkison — Engineering Projects
+# Joshua Wilkison — Engineering Portfolio
 
 https://jbwilkison.github.io/
 
-A static project board featuring the ASI test stand and Tyche static-fire telemetry. Built with HTML and CSS, with no build step or JavaScript dependency.
+The homepage contains a short bio and a project gallery. Project details live in `asi-test-stand.html` and `tyche-static-fire.html`. The Tyche video and its poster are in `assets/`.
 
-## Editing
-
-- `index.html`: project descriptions, video, and background information.
-- `styles.css`: purple and black palette, layout, and typography.
-- `assets/`: Tyche hotfire photo and video.
-
-GitHub Pages publishes from `main` at the repository root. Commit changes to `main` to update the website.
+GitHub Pages publishes from `main` at the repository root. After changing `styles.css`, update its version query in each page to prevent browsers from using old styles.
