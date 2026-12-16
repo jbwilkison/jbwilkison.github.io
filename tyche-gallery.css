@@ -1,0 +1,9 @@
+.tyche-feature { margin-block: 1.5rem 0; }
+.tyche-feature h2, .tyche-gallery h2 { margin-bottom: .85rem; }
+.tyche-gallery { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.tyche-media-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+.tyche-clip h3 { font-size: 1rem; margin-bottom: .55rem; }
+.tyche-clip video { height: auto; max-height: none; }
+.tyche-still a { display: block; }
+.tyche-still img { display: block; width: 100%; height: auto; }
+@media (max-width: 42rem) { .tyche-media-grid { grid-template-columns: minmax(0, 1fr); } }
