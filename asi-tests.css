@@ -1,0 +1,6 @@
+.asi-test-gallery { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.asi-test-gallery h2 { margin-bottom: .85rem; }
+.asi-test-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+.asi-test-recording h3 { font-size: 1rem; margin-bottom: .55rem; }
+.asi-test-recording video { height: auto; max-height: none; }
+@media (max-width: 42rem) { .asi-test-grid { grid-template-columns: minmax(0, 1fr); } }
