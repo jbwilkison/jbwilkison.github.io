@@ -101,3 +101,5 @@ figcaption { font-size: .9375rem; }
   height: auto;
   border: 1px solid var(--line);
 }
+
+.visual-media-library .visual-media-banner { grid-column: 1 / -1; }
