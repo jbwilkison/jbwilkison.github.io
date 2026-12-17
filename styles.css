@@ -94,3 +94,10 @@ figcaption { font-size: .9375rem; }
 @media (max-width: 42rem) {
   .intro-photo { width: min(100%, 10rem); justify-self: start; }
 }
+
+.visual-media-library img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+}
