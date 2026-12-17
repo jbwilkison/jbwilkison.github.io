@@ -8,7 +8,7 @@
   <title>Tyche Static Fire — Joshua Wilkison</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%230b0a0e'/%3E%3Cpath d='M20 7v13c0 5-9 7-10 0' fill='none' stroke='%23bd91ff' stroke-width='4'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css?v=gallery-1">
-  <link rel="stylesheet" href="tyche-gallery.css?v=stills-2">
+  <link rel="stylesheet" href="tyche-gallery.css?v=video-order-1">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -33,18 +33,23 @@
         <figure class="test-recording">
             <video controls playsinline preload="none" poster="assets/tyche-hotfire.jpg" aria-labelledby="tyche-telemetry">
               <source src="assets/tyche-test.mp4" type="video/mp4">
-              <a href="assets/tyche-test.mp4">Download the test video</a>.
             </video>
             <figcaption>Static-fire footage with chamber, fuel-injector, and LOX-injector pressure traces.</figcaption>
           </figure>
-        <p class="media-links"><a href="assets/tyche-test.mp4" download>Download telemetry video</a></p>
       </section>
 
       <section class="tyche-gallery" aria-labelledby="tyche-videos">
         <h2 id="tyche-videos">More test footage</h2>
-        <div class="tyche-media-grid">
+        <div class="tyche-media-grid tyche-video-stack">
           <figure class="tyche-clip">
-            <h3 id="tyche-clip-0"><time datetime="2026-10-24">Oct. 24, 2026</time> · Multicam</h3>
+            <h3 id="tyche-clip-3">"Flamethrower" Ignition Test</h3>
+            <video controls playsinline preload="none" width="1280" height="720" poster="assets/tyche-test-clip-2-poster.webp" aria-labelledby="tyche-clip-3">
+              <source src="assets/tyche-test-clip-2.mp4" type="video/mp4">
+              <a href="assets/tyche-test-clip-2.mp4">Open video</a>
+            </video>
+          </figure>
+          <figure class="tyche-clip">
+            <h3 id="tyche-clip-0">First RDL Engine Ignited via ASI</h3>
             <video controls playsinline preload="none" width="1280" height="720" poster="assets/tyche-2026-10-24-multicam-poster.webp" aria-labelledby="tyche-clip-0">
               <source src="assets/tyche-2026-10-24-multicam.mp4" type="video/mp4">
               <a href="assets/tyche-2026-10-24-multicam.mp4">Open video</a>
@@ -55,13 +60,6 @@
             <video controls playsinline preload="none" width="1280" height="720" poster="assets/tyche-2025-10-25-poster.webp" aria-labelledby="tyche-clip-1">
               <source src="assets/tyche-2025-10-25.mp4" type="video/mp4">
               <a href="assets/tyche-2025-10-25.mp4">Open video</a>
-            </video>
-          </figure>
-          <figure class="tyche-clip">
-            <h3 id="tyche-clip-3">Additional test clip 2</h3>
-            <video controls playsinline preload="none" width="1280" height="720" poster="assets/tyche-test-clip-2-poster.webp" aria-labelledby="tyche-clip-3">
-              <source src="assets/tyche-test-clip-2.mp4" type="video/mp4">
-              <a href="assets/tyche-test-clip-2.mp4">Open video</a>
             </video>
           </figure>
         </div>
