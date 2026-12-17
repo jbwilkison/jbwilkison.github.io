@@ -1,6 +1,77 @@
-.asi-test-gallery { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
-.asi-test-gallery h2 { margin-bottom: .85rem; }
-.asi-test-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
-.asi-test-recording h3 { font-size: 1rem; margin-bottom: .55rem; }
-.asi-test-recording video { height: auto; max-height: none; }
-@media (max-width: 42rem) { .asi-test-grid { grid-template-columns: minmax(0, 1fr); } }
+.asi-test-gallery {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+.asi-test-gallery h2 { margin-bottom: 1rem; }
+.asi-test-timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.asi-test-timeline > li {
+  position: relative;
+  padding-left: 2.75rem;
+  padding-bottom: 1.25rem;
+}
+.asi-test-timeline > li:not(:last-child)::before {
+  position: absolute;
+  content: "";
+  top: 1rem;
+  bottom: -1rem;
+  left: calc(1rem - 1px);
+  width: 2px;
+  background: var(--line);
+}
+.asi-test-timeline > li:last-child { padding-bottom: 0; }
+.asi-timeline-marker {
+  position: absolute;
+  top: .75rem;
+  left: 0;
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  background: var(--background);
+  color: var(--accent);
+  font-size: .875rem;
+  font-weight: 650;
+}
+.asi-test-timeline .asi-test-recording {
+  display: grid;
+  gap: .75rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+.asi-test-recording h3, .asi-test-recording h4 {
+  margin: 0;
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+}
+.asi-test-recording video {
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+}
+.asi-other-recordings {
+  margin-top: 1.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+.asi-other-recordings h3 { margin-bottom: .7rem; }
+.asi-other-recordings .asi-test-recording { max-width: 37rem; }
+.asi-other-recordings h4 { margin-bottom: .55rem; }
+@media (min-width: 46rem) {
+  .asi-test-timeline .asi-test-recording {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
+    align-items: start;
+    gap: 1.25rem;
+  }
+}
+@media (max-width: 30rem) {
+  .asi-test-timeline > li { padding-left: 2.25rem; }
+  .asi-test-timeline .asi-test-recording { padding: .7rem; }
+}
