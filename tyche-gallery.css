@@ -7,3 +7,14 @@
 .tyche-still a { display: block; }
 .tyche-still img { display: block; width: 100%; height: auto; }
 @media (max-width: 42rem) { .tyche-media-grid { grid-template-columns: minmax(0, 1fr); } }
+
+.tyche-stills-layout, .tyche-stills-pair {
+  display: grid;
+  gap: 1.5rem;
+  align-items: start;
+}
+.tyche-stills-pair { gap: .75rem; }
+@media (min-width: 43rem) {
+  .tyche-stills-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+  .tyche-stills-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
